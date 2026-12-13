@@ -6,16 +6,5 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./sections/portfolio/portfolio').then(m => m.PortfolioComponent),
   },
-  {
-    path: 'games',
-    children: [
-      {
-        path: 'snake',
-        loadComponent: () =>
-          import('./games/snake/snake').then(m => m.SnakeComponent),
-      },
-      { path: '', redirectTo: 'snake', pathMatch: 'full' },
-    ],
-  },
   { path: '**', redirectTo: '' },
 ];

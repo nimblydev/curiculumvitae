@@ -1,0 +1,23 @@
+<section id="projects" class="section section--alt">
+  <div class="section__container">
+    <h2 class="section__title">Projets perso</h2>
+
+    <div class="projects-grid">
+      @for (project of projects; track project.id) {
+        <article class="project-card">
+          <header class="project-card__header">
+            <span class="project-card__icon" aria-hidden="true">{{ project.icon }}</span>
+            <h3 class="project-card__name">{{ project.name }}</h3>
+            <span class="project-card__period">{{ project.period }}</span>
+          </header>
+          <p class="project-card__summary">{{ project.summary }}</p>
+          <div class="project-card__tags">
+            @for (tag of project.tags; track tag) {
+              <span class="tag">{{ tag }}</span>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

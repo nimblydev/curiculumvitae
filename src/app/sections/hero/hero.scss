@@ -211,6 +211,6 @@
 }
 
 @media (max-width: 640px) {
-  .hero__nav-links a:not(.hero__nav-game) { display: none; }
+  .hero__nav-links a { display: none; }
   .hero__nav { padding: 12px 16px; }
 }

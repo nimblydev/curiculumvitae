@@ -29,7 +29,7 @@ export class EasterEggService {
 
   private printConsoleMessage(): void {
     console.log('%c👋 Salut, recruteur curieux !', 'font-size:18px;font-weight:bold;color:#c8832a;');
-    console.log('%cCe CV est fait en Angular 22 · Signals · Zoneless · Three.js\nEssaie le Konami Code 🎮', 'font-size:13px;color:#94a3b8;');
+    console.log('%cCe CV est fait en Angular 22 · Signals · Zoneless\nEssaie le Konami Code 🎮', 'font-size:13px;color:#94a3b8;');
     console.log('%c↑ ↑ ↓ ↓ ← → ← → B A', 'font-size:16px;color:#60a5fa;font-weight:bold;');
     console.log('%c...ou clique 3× sur le canyoning 🏔', 'font-size:13px;color:#94a3b8;');
   }

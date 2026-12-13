@@ -384,6 +384,23 @@ body {
   .edu-card__institution { font-size: 9pt !important; }
   .edu-card__year { font-size: 9pt !important; }
 
+  /* ---- Agilité ---- */
+  .agility-grid { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+  .agility-scope { border: 0.5pt solid #ddd !important; padding: 8px !important; border-radius: 4px !important; box-shadow: none !important; }
+  .agility-scope__title { font-size: 10.5pt !important; }
+  .agility-scope__intro { font-size: 8.5pt !important; margin: 2px 0 6px !important; }
+  .agility-action { page-break-inside: avoid; padding: 4px 0 !important; }
+  .agility-action__title { font-size: 9pt !important; }
+  .agility-action__desc { font-size: 8.5pt !important; }
+
+  /* ---- Projets perso ---- */
+  .projects-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
+  .project-card { border: 0.5pt solid #ddd !important; padding: 8px !important; border-radius: 4px !important; page-break-inside: avoid; }
+  .project-card__icon { font-size: 14px !important; }
+  .project-card__name { font-size: 10pt !important; }
+  .project-card__period { font-size: 8pt !important; }
+  .project-card__summary { font-size: 8.5pt !important; margin: 4px 0 !important; }
+
   /* ---- Interests ---- */
   .interests-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 8px !important; }
   .interest-card { border: 0.5pt solid #ddd !important; padding: 10px !important; border-radius: 4px !important; }

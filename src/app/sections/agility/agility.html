@@ -1,0 +1,26 @@
+<section id="agility" class="section section--alt">
+  <div class="section__container">
+    <h2 class="section__title">Agilité en action</h2>
+
+    <div class="agility-grid">
+      @for (scope of scopes; track scope.id) {
+        <article class="agility-scope">
+          <header class="agility-scope__header">
+            <span class="agility-scope__icon" aria-hidden="true">{{ scope.icon }}</span>
+            <h3 class="agility-scope__title">{{ scope.scope }}</h3>
+          </header>
+          <p class="agility-scope__intro">{{ scope.intro }}</p>
+
+          <ul class="agility-scope__actions">
+            @for (action of scope.actions; track action.title) {
+              <li class="agility-action">
+                <h4 class="agility-action__title">{{ action.title }}</h4>
+                <p class="agility-action__desc">{{ action.description }}</p>
+              </li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>
