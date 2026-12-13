@@ -4,6 +4,23 @@ Historique des ajouts et corrections du portfolio interactif.
 
 ---
 
+## [0.7.0] — 2026-12-13
+
+Le CV met désormais en avant l'agilité (dans l'équipe et à l'échelle de l'organisation) et les projets personnels.
+
+### Ajouté
+- Section **Agilité en action** : rôle transverse sur toute l'organisation (baromètre de fonctionnement des équipes, programme d'ateliers, gouvernance des décisions) et pratiques d'équipe (Scrum, atelier responsabilités, culture craft, ROTI).
+- Section **Projets perso** : Canyon Notes, Skyway, Cherche & Trouve, Riftbound Simulator, ROTI Agile, Atelier Mécanique, Le Prométhée Impérial.
+- Liens « Agilité » et « Projets » dans le menu.
+
+### Modifié
+- Poste UNESS : « Lead Tech · Scrum Master & Référent Agile transverse », de 2023 à aujourd'hui.
+- Pitch et sous-titre : 20+ ans d'expérience, rôle d'amélioration continue transverse.
+- Compétences réorganisées en 6 groupes, dont « Agilité & facilitation » et « Qualité & craft » (facilitation d'ateliers, rétrospectives, mob programming, coding dojos…).
+
+### Supprimé
+- Le mini-jeu Snake, son lien dans le menu et la dépendance Three.js : la page se charge plus vite.
+
 ## [0.6.1] — 2026-06-04
 
 ### Ajouté
