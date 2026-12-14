@@ -4,6 +4,11 @@ Historique des ajouts et corrections du portfolio interactif.
 
 ---
 
+## [0.7.2] — 2026-12-14
+
+### Modifié
+- Nombre de sprints animés mis à jour : 80+ au lieu de 60+.
+
 ## [0.7.1] — 2026-12-14
 
 ### Modifié
