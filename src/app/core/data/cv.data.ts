@@ -3,8 +3,8 @@ import type { CvData } from './cv.types';
 export const CV_DATA: CvData = {
   name: 'Yoann Aubry',
   title: 'Lead Tech Fullstack',
-  subtitle: 'Référent Agile & Architecte de Solutions · 20+ ans',
-  pitch: `Développeur Fullstack depuis 2003, j'interviens en Lead Tech pour architecturer et faire évoluer des applications web à fort enjeu technique. Angular et l'écosystème Node.js (Bun, Hono) sont mes terrains de jeu quotidiens ; le DDD et l'Agile, ma culture. Scrum Master de mon équipe et référent agile transverse, je porte l'amélioration continue pour toutes les équipes de l'organisation : baromètre des équipes, ateliers, gouvernance des décisions. J'allie expertise technique, vision architecturale et accompagnement d'équipes — de l'idéation au code en production.`,
+  subtitle: 'Référent Agilité & Architecte de Solutions · 20+ ans',
+  pitch: `Développeur Fullstack depuis 2003, j'interviens en Lead Tech pour architecturer et faire évoluer des applications web à fort enjeu technique. Angular et l'écosystème Node.js (Bun, Hono) sont mes terrains de jeu quotidiens ; le DDD et l'Agilité, ma culture. Scrum Master de mon équipe et référent Agilité transverse, je porte l'amélioration continue pour toutes les équipes de l'organisation : baromètre des équipes, ateliers, gouvernance. J'allie expertise technique, vision architecturale et accompagnement d'équipes — de l'idéation au code en production.`,
   contact: {
     phone: '06 89 84 14 13',
     email: 'yo.aubry@gmail.com',
@@ -14,7 +14,7 @@ export const CV_DATA: CvData = {
   experiences: [
     {
       id: 'uness',
-      role: 'Lead Tech · Scrum Master & Référent Agile transverse',
+      role: 'Lead Tech · Scrum Master & Référent Agilité transverse',
       company: 'GIP UNESS',
       period: '2023 – aujourd\'hui',
       location: 'Gières',
@@ -24,7 +24,7 @@ export const CV_DATA: CvData = {
         'Transition Agile : mise en place des rituels Scrum, 60+ sprints, Event Storming, Story Mapping',
         'Proxy PO : idéation → backlog pour le nouveau dispositif d\'entraînement étudiants',
         'Pilotage d\'une équipe de 5 développeurs, coordination métier ↔ tech',
-        'Rôle transverse au-delà de mon équipe : démarche d\'amélioration continue pour toutes les équipes de l\'organisation (baromètre, ateliers, gouvernance des décisions)',
+        'Rôle transverse au-delà de mon équipe : démarche d\'amélioration continue pour toutes les équipes de l\'organisation (baromètre, ateliers, gouvernance)',
       ],
       tags: ['Angular', 'Node.js', 'Microservices', 'Scrum', 'DDD', 'API REST', 'CI/CD', 'BDD'],
     },
@@ -99,7 +99,7 @@ export const CV_DATA: CvData = {
     {
       category: 'Agilité & facilitation',
       icon: '↻',
-      skills: ['Scrum Master', 'Product Ownership', 'Facilitation d\'ateliers', 'Rétrospectives', 'Event Storming', 'Story Mapping', 'Amélioration continue', 'Gouvernance des décisions'],
+      skills: ['Scrum Master', 'Product Ownership', 'Facilitation d\'ateliers', 'Rétrospectives', 'Event Storming', 'Story Mapping', 'Amélioration continue', 'Gouvernance'],
     },
     {
       category: 'Qualité & craft',
@@ -128,7 +128,7 @@ export const CV_DATA: CvData = {
           description: 'Plan d\'action tiré du baromètre : rétros thématiques pour fermer la boucle d\'amélioration, atelier « Décider ensemble », atelier « Se rapprocher des utilisateurs », puis point d\'étape sur les expérimentations.',
         },
         {
-          title: 'Gouvernance des décisions',
+          title: 'Gouvernance',
           description: 'Registre des décisions partagé dans YouTrack (contexte, options, décision, suivi) : encadrement des travaux hors sprint, librairies communes entre équipes.',
         },
       ],
