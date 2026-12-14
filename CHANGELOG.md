@@ -4,6 +4,11 @@ Historique des ajouts et corrections du portfolio interactif.
 
 ---
 
+## [0.7.1] — 2026-12-14
+
+### Modifié
+- Vocabulaire harmonisé : « Référent Agilité » au lieu de « Référent Agile », et « gouvernance » au lieu de « gouvernance des décisions » (intro, expérience, compétences, section Agilité, aperçu PDF).
+
 ## [0.7.0] — 2026-12-13
 
 Le CV met désormais en avant l'agilité (dans l'équipe et à l'échelle de l'organisation) et les projets personnels.
