@@ -21,7 +21,7 @@ export const CV_DATA: CvData = {
       highlights: [
         'Architecture microservices et APIs scalables pour une plateforme utilisée par 15 000 étudiants (haute disponibilité)',
         'Garant de la qualité technique : Clean Code, CI/CD, ADR, documentation Swagger/OpenAPI',
-        'Transition Agile : mise en place des rituels Scrum, 60+ sprints, Event Storming, Story Mapping',
+        'Transition Agile : mise en place des rituels Scrum, 80+ sprints, Event Storming, Story Mapping',
         'Proxy PO : idéation → backlog pour le nouveau dispositif d\'entraînement étudiants',
         'Pilotage d\'une équipe de 5 développeurs, coordination métier ↔ tech',
         'Rôle transverse au-delà de mon équipe : démarche d\'amélioration continue pour toutes les équipes de l\'organisation (baromètre, ateliers, gouvernance)',
@@ -141,7 +141,7 @@ export const CV_DATA: CvData = {
       actions: [
         {
           title: 'Scrum au quotidien',
-          description: '60+ sprints animés en Scrum Master / Proxy PO, avec Event Storming, Story Mapping et spécifications BDD/Gherkin.',
+          description: '80+ sprints animés en Scrum Master / Proxy PO, avec Event Storming, Story Mapping et spécifications BDD/Gherkin.',
         },
         {
           title: 'Responsabilités et circuits',
